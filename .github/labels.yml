@@ -1,0 +1,11 @@
+- name: bug
+  color: d73a4a
+  description: Something isn't working correctly
+
+- name: feature request
+  color: a2eeef
+  description: New capability or improvement suggestion
+
+- name: duplicate
+  color: cfd3d7
+  description: This issue or request is already tracked elsewhere
