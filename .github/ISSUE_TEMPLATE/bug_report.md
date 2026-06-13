@@ -8,35 +8,18 @@ labels: bug
 
 <!-- e.g. JWT Decoder, Diff Viewer, Sprint Pointer -->
 
-## Description
+## What happened?
 
-<!-- A clear, one-sentence summary of the bug. -->
+<!-- What did you expect and what did you get instead? -->
 
-## Steps to Reproduce
+## Steps to reproduce
 
-1. 
-2. 
-3. 
-
-## Expected Behavior
-
-<!-- What should have happened? -->
-
-## Actual Behavior
-
-<!-- What happened instead? Include any error messages you saw. -->
+<!-- How do we trigger this? -->
 
 ## Browser & OS
 
-| Field   | Value |
-|---------|-------|
-| Browser | <!-- e.g. Chrome 124, Firefox 125, Safari 17 --> |
-| OS      | <!-- e.g. macOS 14.4, Windows 11, Ubuntu 22.04 --> |
+<!-- e.g. Chrome 124 on macOS 14, Firefox on Windows 11 -->
 
-## Screenshots or Screen Recording
+## Screenshots
 
-<!-- Drag and drop images or a GIF here if it helps illustrate the problem. -->
-
-## Additional Context
-
-<!-- Anything else that might be relevant — link to a specific URL, a particular input that triggers the bug, etc. -->
+<!-- If it helps, paste or drag one in -->

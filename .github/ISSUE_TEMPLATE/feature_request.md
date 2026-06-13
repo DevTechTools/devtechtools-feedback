@@ -1,23 +1,17 @@
 ---
 name: Feature Request
-about: Suggest an improvement or new capability
+about: Suggest an improvement or new idea
 labels: feature request
 ---
 
-## What problem does this solve?
+## What problem are you running into?
 
-<!-- Describe the situation or pain point that this feature would address.
-     Don't start with the solution — start with the problem.
-     e.g. "When I paste a large JWT, I can't easily see the expiry date without decoding the payload manually." -->
+<!-- What's the situation that made you want this? -->
 
-## Proposed Solution
+## What would you like to see?
 
-<!-- Describe what you'd like to see. Be as specific as you can — include UI sketch, example input/output, or workflow description if helpful. -->
+<!-- Describe the change or feature you have in mind. -->
 
-## Alternatives You've Considered
+## Anything else?
 
-<!-- Have you worked around this in a different way? Are there other approaches that could solve the problem? -->
-
-## Additional Context
-
-<!-- Any other context, screenshots, or examples that support the request. -->
+<!-- Workarounds you've tried, similar tools that do this well, screenshots, etc. -->
